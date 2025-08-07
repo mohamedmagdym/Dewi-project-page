@@ -1,0 +1,161 @@
+body {
+  font-family: auto;
+  font-family: var(--default-font);
+}
+:root {
+  --default-font: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --heading-font: "Raleway", sans-serif;
+  --nav-font: "Inter", sans-serif;
+}
+nav {
+  font-family: auto;
+  opacity: 0.9;
+  background-color: rgba(21, 34, 43, 0.85);
+}
+.navbar-brand,
+nav .ul1 li a {
+  color: aliceblue;
+  -o-transition: 0.3s;
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  -ms-transition: 0.3s;
+  transition: 0.3s;
+}
+nav .ul1 li a:hover {
+  -o-transform: scale(1.1);
+  border-bottom: 2px solid #e6c315;
+  color: #e02424;
+  -o-transition: 0.3s;
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  -ms-transition: 0.3s;
+  transition: 0.3s;
+  -webkit-transform: scale(1.1);
+  -moz-transform: scale(1.1);
+  -ms-transform: scale(1.1);
+  transform: scale(1.1);
+}
+nav .ul2 li a {
+  color: black;
+}
+nav .btn-1:hover {
+  color: rgb(73, 181, 69) !important;
+  border-color: bisque !important;
+}
+.hero h2,
+.hero h3 {
+  color: rgb(58, 58, 58) !important;
+  text-align: center;
+  align-items: center;
+}
+.hero .btn:hover {
+  background: rgba(0, 0, 0, 0.737) !important;
+  color: white !important;
+}
+.row1 img {
+  -o-transition: 0.3s;
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  -ms-transition: 0.3s;
+  transition: 0.3s;
+}
+.row1 img:hover {
+  -o-transform: scale(1.1);
+  -webkit-transform: scale(1.1);
+  -moz-transform: scale(1.1);
+  -ms-transform: scale(1.1);
+  transform: scale(1.1);
+}
+.about-2 {
+  background-color: #cdc4c4;
+}
+.row-2 div .card {
+  transition: 0.3s;
+}
+.row-2 div .card:hover {
+  -o-transform: scale(1.1);
+  -webkit-transform: scale(1.1);
+  -moz-transform: scale(1.1);
+  -ms-transform: scale(1.1);
+  transform: scale(1.1);
+}
+.services .text-content .text1::before {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 3px;
+  background-color: #e6c315;
+  left: 65px;
+  top: 17px;
+  transition: width 0.3s ease-in-out;
+}
+.card-body {
+  bottom: -50%;
+  width: 80%;
+  margin: 8%;
+  background-color: #ffffffcf;
+  border-radius: 10px;
+  color: black;
+}
+.card img {
+  -o-transition: 0.3s;
+  -o-transition: 0.3s;
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  -ms-transition: 0.3s;
+  transition: 0.3s;
+}
+.card img:hover {
+  -o-transform: scale(1.1);
+  -webkit-transform: scale(1.1);
+  -moz-transform: scale(1.1);
+  -ms-transform: scale(1.1);
+  transform: scale(1.1);
+}
+.services-2 {
+  background-color: #f8f9fa;
+}
+.row-3 div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+.row-3 div img{
+  width: 35%;
+}
+.footer {
+  background-color: #212529;
+  color: white;
+  padding: 20px 0;
+}
+.footer .part1 a{
+  -o-transition: 0.3s;
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  -ms-transition: 0.3s;
+  transition: 0.3s;
+}
+.footer a:hover{
+  color: #e6c315;
+  transition: color 0.3s ease-in-out;
+
+}
+.footer .part2 ul li a , .footer .part3 ul li a {
+  -o-transition: 0.3s;
+  color: rgba(255, 255, 255, 0.55);
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  -ms-transition: 0.3s;
+  transition: 0.3s;
+}
+.footer .part3 ul li a:hover {
+  color: #e6c315;
+  transition: color 0.3s ease-in-out;
+}
+.footer .part2 ul li a:hover{
+  color: #e6c315;
+  transition: color 0.3s ease-in-out;
+}
