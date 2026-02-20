@@ -3,56 +3,121 @@ body {
   font-family: var(--default-font);
 }
 :root {
-  --default-font: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
-    "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
-    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --default-font:
+    "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   --heading-font: "Raleway", sans-serif;
   --nav-font: "Inter", sans-serif;
 }
-nav {
-  font-family: auto;
-  opacity: 0.9;
-  background-color: rgba(21, 34, 43, 0.85);
+/* ===== Navbar Links Hover Effect ===== */
+.navbar .nav-link {
+  position: relative;
+  color: #fff !important;
+  transition: all 0.3s ease;
 }
-.navbar-brand,
-nav .ul1 li a {
-  color: aliceblue;
-  -o-transition: 0.3s;
-  -webkit-transition: 0.3s;
-  -moz-transition: 0.3s;
-  -ms-transition: 0.3s;
-  transition: 0.3s;
+
+/* خط تحت اللينك بأنيميشن */
+.navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #ff8800;
+  transition: width 0.3s ease;
 }
-nav .ul1 li a:hover {
-  -o-transform: scale(1.1);
-  border-bottom: 2px solid #e6c315;
-  color: #e02424;
-  -o-transition: 0.3s;
-  -webkit-transition: 0.3s;
-  -moz-transition: 0.3s;
-  -ms-transition: 0.3s;
-  transition: 0.3s;
-  -webkit-transform: scale(1.1);
-  -moz-transform: scale(1.1);
-  -ms-transform: scale(1.1);
-  transform: scale(1.1);
+
+.navbar .nav-link:hover {
+  color: #ff8800 !important;
+  transform: translateY(-2px);
 }
-nav .ul2 li a {
-  color: black;
+
+.navbar .nav-link:hover::after {
+  width: 100%;
 }
-nav .btn-1:hover {
-  color: rgb(73, 181, 69) !important;
-  border-color: bisque !important;
+
+/* ===== Dropdown Animation ===== */
+.dropdown-menu {
+  border-radius: 10px;
+  animation: fadeInDown 0.3s ease forwards;
 }
-.hero h2,
-.hero h3 {
-  color: rgb(58, 58, 58) !important;
-  text-align: center;
-  align-items: center;
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
-.hero .btn:hover {
-  background: rgba(0, 0, 0, 0.737) !important;
-  color: white !important;
+
+/* ===== Button Hover ===== */
+.navbar .btn {
+  transition: all 0.3s ease;
+}
+
+.navbar .btn:hover {
+  background-color: #ff8800;
+  color: #000;
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(255, 136, 0, 0.4);
+}
+
+/* ===== Smooth collapse animation ===== */
+.navbar-collapse {
+  transition: all 0.4s ease-in-out;
+}
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+/* ===== Hero Overlay ===== */
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+/* ===== Text Animation on Load ===== */
+.hero-title {
+  font-size: 3rem;
+  animation: fadeUp 1s ease forwards;
+}
+
+.hero-subtitle {
+  font-size: 1.3rem;
+  margin-top: 10px;
+  animation: fadeUp 1.4s ease forwards;
+}
+
+.hero-btn {
+  animation: fadeUp 1.8s ease forwards;
+  transition: all 0.3s ease;
+}
+
+/* ===== Button Hover ===== */
+.hero-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 10px 25px rgba(255, 193, 7, 0.5);
+}
+
+/* ===== Floating Title Effect ===== */
+.hero-title:hover {
+  letter-spacing: 2px;
+  transition: 0.3s ease;
+}
+
+/* ===== Keyframes ===== */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 .row1 img {
   -o-transition: 0.3s;
@@ -123,39 +188,56 @@ nav .btn-1:hover {
   align-items: center;
   overflow: hidden;
 }
-.row-3 div img{
+.row-3 div img {
   width: 35%;
 }
-.footer {
-  background-color: #212529;
-  color: white;
-  padding: 20px 0;
+/* ===== Footer General ===== */
+footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
-.footer .part1 a{
-  -o-transition: 0.3s;
-  -webkit-transition: 0.3s;
-  -moz-transition: 0.3s;
-  -ms-transition: 0.3s;
-  transition: 0.3s;
-}
-.footer a:hover{
-  color: #e6c315;
-  transition: color 0.3s ease-in-out;
 
+/* ===== Footer Links Hover ===== */
+footer ul li a {
+  position: relative;
+  transition: all 0.3s ease;
+  display: inline-block;
 }
-.footer .part2 ul li a , .footer .part3 ul li a {
-  -o-transition: 0.3s;
-  color: rgba(255, 255, 255, 0.55);
-  -webkit-transition: 0.3s;
-  -moz-transition: 0.3s;
-  -ms-transition: 0.3s;
-  transition: 0.3s;
+
+footer ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0%;
+  height: 2px;
+  background-color: #ff8800;
+  transition: width 0.3s ease;
 }
-.footer .part3 ul li a:hover {
-  color: #e6c315;
-  transition: color 0.3s ease-in-out;
+
+footer ul li a:hover {
+  color: #ff8800 !important;
+  transform: translateX(5px);
 }
-.footer .part2 ul li a:hover{
-  color: #e6c315;
-  transition: color 0.3s ease-in-out;
+
+footer ul li a:hover::after {
+  width: 100%;
+}
+
+/* ===== Social Icons ===== */
+footer .fa-brands {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+}
+
+footer .fa-brands:hover {
+  background-color: #ff8800;
+  color: #000;
+  transform: translateY(-5px) scale(1.1);
+  box-shadow: 0 5px 15px rgba(255, 136, 0, 0.4);
 }
